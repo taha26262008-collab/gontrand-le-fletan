@@ -100,7 +100,7 @@ public class Gontrand extends ObjetMobile {
     // Faux si invincible (aucune vie perdue)
     public void perdreVie() {
         if (estInvincible()) {
-            return ;
+            return;
         }
         vies--;
         tempsInvincible = DUREE_INVINCIBILITE;

@@ -63,7 +63,7 @@ public class AffichageFixe {
         gc.restore();
     }
 
-   // Noir à 40% d'opacité
+    // Noir à 40% d'opacité
     public static void assombrir(GraphicsContext gc) {
         gc.save();
         gc.setFill(Color.rgb(0, 0, 0, 0.4));

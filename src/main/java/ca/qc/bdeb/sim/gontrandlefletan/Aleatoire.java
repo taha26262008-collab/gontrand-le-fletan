@@ -6,16 +6,17 @@ import java.util.Random;
 public class Aleatoire {
     private static final Random RANDOM = new Random();
 
-    private Aleatoire() {}
+    private Aleatoire() {
+    }
 
     // max exclu
     public static double entre(double min, double max) {
-        return RANDOM.nextDouble(min,max);
+        return RANDOM.nextDouble(min, max);
     }
 
     // min et max inclus
     public static int entier(int min, int max) {
-         return RANDOM.nextInt(min,max+1);
+        return RANDOM.nextInt(min, max + 1);
     }
 
 

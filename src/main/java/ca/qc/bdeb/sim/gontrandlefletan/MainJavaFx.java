@@ -38,7 +38,6 @@ public class MainJavaFx extends Application {
     private Stage fenetre;
 
 
-
     @Override
     public void start(Stage fenetre) {
         this.fenetre = fenetre;

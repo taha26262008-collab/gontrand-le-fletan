@@ -10,7 +10,8 @@ import java.util.Map;
 public class Images {
     private static final HashMap<String, Image> CACHE = new HashMap<>();
 
-    private Images() {}
+    private Images() {
+    }
 
     public static Image get(String nom) {
         Image image = CACHE.get(nom);

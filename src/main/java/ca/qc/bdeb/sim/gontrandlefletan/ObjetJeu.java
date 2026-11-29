@@ -49,9 +49,13 @@ public abstract class ObjetJeu {
         gc.strokeRect(camera.versEcranX(x), y, largeur, hauteur);
     }
 
-    public double getX() { return x; }
+    public double getX() {
+        return x;
+    }
 
-    public double getLargeur() { return largeur; }
+    public double getLargeur() {
+        return largeur;
+    }
 
 }
 

@@ -2,7 +2,8 @@ package ca.qc.bdeb.sim.gontrandlefletan;
 
 
 public class Constantes {
-    private Constantes() {}
+    private Constantes() {
+    }
 
     public static final double LARGEUR_FENETRE = 900;
     public static final double HAUTEUR_FENETRE = 520;

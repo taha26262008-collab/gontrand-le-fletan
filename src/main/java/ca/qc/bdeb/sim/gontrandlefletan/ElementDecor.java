@@ -24,3 +24,4 @@ public class ElementDecor extends ObjetJeu {
         dessinerImage(gc, camera, image);
     }
 }
+

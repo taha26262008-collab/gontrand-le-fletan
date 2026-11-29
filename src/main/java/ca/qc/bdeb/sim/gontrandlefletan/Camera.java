@@ -43,6 +43,7 @@ public class Camera {
     public Point2D versEcran(Point2D positionMonde) {
         return new Point2D(versEcranX(positionMonde.getX()), positionMonde.getY());
     }
+
     // Vrai si l'objet est au moins en partie dans l'écran
     public boolean estVisible(ObjetJeu objet) {
         Rectangle2D ecran = new Rectangle2D(x, 0, largeurEcran, hauteurEcran);
