@@ -245,6 +245,7 @@ public class Jeu {
             AffichageFixe.dessinerInfosDebug(gc, poissons.size(), projectiles.size(), pourcentage);
         }
 
+
         if (partieTerminee) {
             AffichageFixe.dessinerTexteCentre(gc, "FIN DE PARTIE", Color.DARKRED, 64, FontWeight.BOLD);
         } else if (tempsNiveau < DUREE_AFFICHAGE_NIVEAU) {
